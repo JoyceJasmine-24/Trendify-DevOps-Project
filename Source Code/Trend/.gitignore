@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.terraform/
+*.tfstate
+*.tfstate.backup
+terraform.tfstate
+terraform.tfstate.backup
+*.pem
+.env
+.terraform/
+*.tfstate
+*.tfstate.backup
